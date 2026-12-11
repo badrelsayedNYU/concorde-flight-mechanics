@@ -2,7 +2,8 @@
 import math
 
 KSFO = (37.6189, -122.3750)   # San Francisco International
-CYWG = (49.9100, -97.2399)    # Winnipeg James Armstrong Richardson International
+PHNL = (21.3187, -157.9225)   # Honolulu, Daniel K. Inouye International (flown route)
+CYWG = (49.9100, -97.2399)    # Winnipeg (original plan, progress update only)
 
 
 def great_circle(a, b):
