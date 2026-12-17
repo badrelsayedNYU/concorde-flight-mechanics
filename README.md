@@ -35,6 +35,7 @@ python -m plots.profile      # altitude/Mach vs time and fuel vs distance -> fig
 | `concorde/compare.py` | Calculation vs simulation, phase by phase |
 | `data/sim_checkpoints.csv` | The 16 FlightGear checkpoints (Tyler's "Concorde Simulator Data" sheet) |
 | `plots/polar.py`, `plots/profile.py` | Report figures 2.1, 4.1 and 4.2 |
+| `plots/house_style.py`, `plots/house.mplstyle` | Shared figure style (AIAA-based, colour-blind-safe) and export presets |
 
 ## Results
 
